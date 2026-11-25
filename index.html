@@ -6,6 +6,26 @@
         <title>lab 01</title>
     </head>
     <body>
+        <!-- PageLoader Event -->
+        <div id="initial-loader" class="initial-loader">
+            <div class="initial-loader-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <script>
+            window.__initialLoaderTimers = [
+                window.setTimeout(() => {
+                    document
+                        .getElementById('initial-loader')
+                        ?.classList.add('initial-loader--visible');
+                }, 150),
+            ];
+        </script>
+
+        <!-- root -->
         <div id="root"></div>
         <script type="module" src="/src/main.tsx"></script>
     </body>
