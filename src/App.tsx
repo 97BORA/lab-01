@@ -1,7 +1,7 @@
 function App() {
     return (
         <main>
-            <h1>Get started</h1>
+            <h1>App tsx View</h1>
         </main>
     );
 }
