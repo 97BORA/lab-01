@@ -8,3 +8,4 @@ storybook-static
 .next
 package-lock.json
 .husky/_
+/apps/

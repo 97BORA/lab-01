@@ -11,6 +11,7 @@ import tseslint from 'typescript-eslint';
 export default [
     {
         ignores: [
+            'apps/',
             '**/dist/**',
             '**/dist-ssr/**',
             '**/coverage/**',

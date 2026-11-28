@@ -7,6 +7,6 @@ test('renders app root', () => {
     render(<App />);
 
     expect(
-        screen.getByRole('heading', { name: /get started/i }),
+        screen.getByRole('heading', { name: 'App tsx View' }),
     ).toBeInTheDocument();
 });
