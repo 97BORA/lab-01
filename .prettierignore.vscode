@@ -1,0 +1,12 @@
+# VS Code에서 저장할 때는 apps/ 안의 소스도 포맷한다.
+# 루트의 npm 명령은 .prettierignore를 사용한다.
+node_modules
+.git
+dist
+dist-ssr
+coverage
+build
+storybook-static
+.next
+package-lock.json
+**/.husky/_/
